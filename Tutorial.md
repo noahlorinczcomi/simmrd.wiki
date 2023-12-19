@@ -76,6 +76,13 @@ To generate simulated GWAS summary statistics using these parameters and assign 
 ```R
 gwas_data=generate_individual(individual_params)
 ```
+# Using default parameter configurations
+We have also created many default configurations of the simulation setting parameters to achieve desired scenarios spanning a spectrum of uncorrelated horizontal pleiotropy (UHP), correlated horizontal pleiotropy (CHP), weak instruments, UHP and CHP, UHP and CHP and weak instruments, GWAS sample size, GWAS sample overlap, and numbers of exposures. Here is an example of how to perform
+```R
+summary_params=source('default_setups/UHP/UHP CHP WEAK/UHPandCHPandWEAK_30kGWAS_100SNPs_1exposure_fullOverlap.R')
+gwas_data=generate_summary(summary_params)
+```
+
 # Plotting simulated data
 If you used ```generate_summary()```, execute the following in R:
 ```R
