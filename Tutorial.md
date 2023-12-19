@@ -81,9 +81,9 @@ If you used ```generate_summary()```, execute the following in R:
 ```R
 plot_simdata(gwas_data,summary_params) 
 ```
-![](p1.svg)
+![](https://raw.githubusercontent.com/noahlorinczcomi/simmr/main/p1.svg)
 If you used ```generate_individual()```, execute the following in R:
 ```R
 plot_simdata(gwas_data,individual_params) 
 ```
-![](p2.svg)
+![](https://raw.githubusercontent.com/noahlorinczcomi/simmr/main/p2.svg)
