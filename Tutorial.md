@@ -1,8 +1,10 @@
 # General Steps
-The steps to generating and plotting data using the ```simmrd``` R package are the following:
-1) Define a named list of parameters which are relevant to the type of simulated data you are generated. Call this list ```params```. 
-    - The lists of parameters depends on the type of simulated data you ultimately want to generate. If you want to first generate individual-level data then use it to generate GWAS summary statistics. See 2) for more details.
-2) Give your list of parameters to either ```generate_summary(params)``` or ```generate_individual(params)```.
+To generate simulated data, you can either use one or more of our 80 default setups, or you can define your own simulation scenario yourself. If you want to use one of our default setups, see the **Using default setups** section below. If you want to design the simulation scenario yourself, see either the **Using ```generate_summary()```** (to directly generate GWAS summary statistics) or **Using ```generate_individual()```** (to first generate individual-level GWAS data) sections below.
+
+The complete steps to generate and plot data using the ```simmrd``` R package are the following:
+1) Define a named list of parameters which are relevant to the type of simulated data you intend to generate. Call this list ```params```. 
+    - The lists of parameters depends on the type of simulated data you ultimately want to generate.
+2) Give your list of parameters to either ```generate_summary(params)``` or ```generate_individual(params)``` accordingly.
 
 # Using ```generate_summary()```
 Below is a named list of parameters to be used with the ```generate_summary()``` command. **The names of the parameters must not be changed. Change only the values assigned to each item**.
@@ -76,7 +78,7 @@ To generate simulated GWAS summary statistics using these parameters and assign 
 ```R
 gwas_data=generate_individual(individual_params)
 ```
-# Using default parameter configurations
+# Using default setups
 We have also created many default configurations of the simulation setting parameters to achieve desired scenarios spanning a spectrum of uncorrelated horizontal pleiotropy (UHP), correlated horizontal pleiotropy (CHP), weak instruments, UHP and CHP, UHP and CHP and weak instruments, GWAS sample size, GWAS sample overlap, and numbers of exposures. Here is an example of how to use one of our default setups of a CHP scenario:
 ```R
 summary_params=source('default_setups/CHP/CHP_30kGWAS_100SNPs_1exposure_fullOverlap.R')
