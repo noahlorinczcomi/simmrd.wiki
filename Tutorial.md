@@ -1,5 +1,9 @@
 # General Steps
-To generate simulated data, you can either use one or more of our 80 default setups, or you can define your own simulation scenario yourself. If you want to use one of our default setups, see the **Using default setups** section below. If you want to design the simulation scenario yourself, see either the **Using ```generate_summary()```** (to directly generate GWAS summary statistics) or **Using ```generate_individual()```** (to first generate individual-level GWAS data) sections below.
+To generate simulated data, you can either use one or more of our 80 default setups, or you can define your own simulation scenario yourself. 
+
+If you want to use one of our default setups, see the **Using default setups** section below. If you want to design the simulation scenario yourself, see either the **Using ```generate_summary()```** (to directly generate GWAS summary statistics) or **Using ```generate_individual()```** (to first generate individual-level GWAS data) sections below.
+
+Most people will want to simply use ```generate_summary()```.
 
 The complete steps to generate and plot data using the ```simmrd``` R package are the following:
 1) Define a named list of parameters which are relevant to the type of simulated data you intend to generate. Call this list ```params```. 
