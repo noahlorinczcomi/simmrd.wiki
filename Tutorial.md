@@ -85,7 +85,8 @@ gwas_data=generate_individual(individual_params)
 # Using default setups
 We have also created many default configurations of the simulation setting parameters to achieve desired scenarios spanning a spectrum of uncorrelated horizontal pleiotropy (UHP), correlated horizontal pleiotropy (CHP), weak instruments, UHP and CHP, UHP and CHP and weak instruments, GWAS sample size, GWAS sample overlap, and numbers of exposures. Here is an example of how to use one of our default setups of a CHP scenario:
 ```R
-summary_params=source('default_setups/CHP/CHP_30kGWAS_100SNPs_1exposure_fullOverlap.R')
+source('default_setups/CHP/CHP_30kGWAS_100SNPs_1exposure_fullOverlap.R')
+# or: source('https://raw.githubusercontent.com/noahlorinczcomi/simmrd/refs/heads/main/default_setups/CHP/CHP_30kGWAS_100SNPs_1exposure_fullOverlap.R')
 gwas_data=generate_summary(summary_params)
 ```
 
